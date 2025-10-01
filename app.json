@@ -1,0 +1,84 @@
+{
+  "name": "CavendishMobile",
+  "displayName": "Cavendish Auto Services",
+  "description": "Vehicle importation and delivery management mobile application",
+  "version": "1.0.0",
+  "versionCode": 1,
+  "bundleId": "com.cavendishauto.mobile",
+  "packageName": "com.cavendishauto.mobile",
+  "orientation": "portrait",
+  "icon": "./src/assets/images/app-icon.png",
+  "splash": {
+    "image": "./src/assets/images/splash.png",
+    "backgroundColor": "#163b55"
+  },
+  "platforms": ["ios", "android"],
+  "privacy": "unlisted",
+  "scheme": "cavendishauto",
+  "assetBundlePatterns": [
+    "src/assets/**/*"
+  ],
+  "ios": {
+    "bundleIdentifier": "com.cavendishauto.mobile",
+    "buildNumber": "1.0.0",
+    "supportsTablet": true,
+    "infoPlist": {
+      "NSLocationWhenInUseUsageDescription": "This app needs access to location when open to provide navigation and tracking features.",
+      "NSLocationAlwaysAndWhenInUseUsageDescription": "This app needs access to location to provide real-time tracking for deliveries.",
+      "NSCameraUsageDescription": "This app needs access to camera to capture vehicle photos and documents.",
+      "NSPhotoLibraryUsageDescription": "This app needs access to photo library to select and upload images.",
+      "NSMicrophoneUsageDescription": "This app needs access to microphone for video recording features.",
+      "NSFaceIDUsageDescription": "This app uses Face ID for secure authentication.",
+      "NSContactsUsageDescription": "This app needs access to contacts for emergency contact features.",
+      "NSCalendarsUsageDescription": "This app needs access to calendar to schedule deliveries.",
+      "CFBundleURLTypes": [
+        {
+          "CFBundleURLName": "cavendishauto",
+          "CFBundleURLSchemes": ["cavendishauto"]
+        }
+      ]
+    }
+  },
+  "android": {
+    "package": "com.cavendishauto.mobile",
+    "versionCode": 1,
+    "adaptiveIcon": {
+      "foregroundImage": "./src/assets/images/adaptive-icon.png",
+      "backgroundColor": "#163b55"
+    },
+    "permissions": [
+      "CAMERA",
+      "READ_EXTERNAL_STORAGE",
+      "WRITE_EXTERNAL_STORAGE",
+      "ACCESS_FINE_LOCATION",
+      "ACCESS_COARSE_LOCATION",
+      "ACCESS_BACKGROUND_LOCATION",
+      "VIBRATE",
+      "USE_FINGERPRINT",
+      "USE_BIOMETRIC",
+      "INTERNET",
+      "ACCESS_NETWORK_STATE",
+      "WAKE_LOCK",
+      "RECEIVE_BOOT_COMPLETED",
+      "READ_CONTACTS",
+      "WRITE_CALENDAR",
+      "READ_CALENDAR"
+    ],
+    "intentFilters": [
+      {
+        "action": "VIEW",
+        "data": {
+          "scheme": "cavendishauto"
+        },
+        "category": ["BROWSABLE", "DEFAULT"]
+      }
+    ]
+  },
+  "notification": {
+    "icon": "./src/assets/images/notification-icon.png",
+    "color": "#f5861a",
+    "iosDisplayInForeground": true,
+    "androidMode": "default",
+    "androidCollapsedTitle": "#{unread_notifications} new updates"
+  }
+}
