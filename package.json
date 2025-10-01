@@ -1,0 +1,262 @@
+{
+  "name": "cavendish-mobile-app",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Cavendish Auto Services mobile application for iOS and Android",
+  "author": "Cavendish Autos & Services <support@cavendishauto.com>",
+  "homepage": "https://cavendishauto.com",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/mohashyne/cavendish-mobile-app.git"
+  },
+  "bugs": {
+    "url": "https://github.com/mohashyne/cavendish-mobile-app/issues",
+    "email": "support@cavendishauto.com"
+  },
+  "keywords": [
+    "react-native",
+    "mobile",
+    "cavendish",
+    "auto-services",
+    "vehicle-import",
+    "logistics",
+    "nigeria"
+  ],
+  "license": "PROPRIETARY",
+  "scripts": {
+    "android": "react-native run-android",
+    "ios": "react-native run-ios",
+    "start": "react-native start",
+    "test": "jest",
+    "test:coverage": "jest --coverage",
+    "test:watch": "jest --watch",
+    "test:e2e": "detox test",
+    "lint": "eslint . --ext .js,.jsx,.ts,.tsx",
+    "lint:fix": "eslint . --ext .js,.jsx,.ts,.tsx --fix",
+    "format": "prettier --write \"**/*.{js,jsx,ts,tsx,json,md}\"",
+    "format:check": "prettier --check \"**/*.{js,jsx,ts,tsx,json,md}\"",
+    "type-check": "tsc --noEmit",
+    "build:android": "cd android && ./gradlew assembleRelease",
+    "build:android-bundle": "cd android && ./gradlew bundleRelease",
+    "build:ios": "react-native run-ios --configuration Release",
+    "clean": "react-native clean-project-auto",
+    "clean:android": "cd android && ./gradlew clean",
+    "clean:ios": "cd ios && xcodebuild clean",
+    "pods": "cd ios && pod install",
+    "postinstall": "cd ios && pod install",
+    "flipper": "npx react-native doctor",
+    "storybook": "start-storybook -p 7007",
+    "prestorybook": "rnstl",
+    "bundle:android": "npx react-native bundle --platform android --dev false --entry-file index.js --bundle-output android/app/src/main/assets/index.android.bundle --assets-dest android/app/src/main/res",
+    "bundle:ios": "npx react-native bundle --platform ios --dev false --entry-file index.js --bundle-output ios/main.jsbundle",
+    "generate:icons": "npx react-native set-icon",
+    "generate:splash": "npx react-native set-splash"
+  },
+  "dependencies": {
+    "@react-native-async-storage/async-storage": "^1.21.0",
+    "@react-native-camera-roll/camera-roll": "^7.4.0",
+    "@react-native-community/datetimepicker": "^7.6.2",
+    "@react-native-community/netinfo": "^11.1.0",
+    "@react-native-firebase/app": "^18.6.2",
+    "@react-native-firebase/messaging": "^18.6.2",
+    "@react-native-firebase/crashlytics": "^18.6.2",
+    "@react-native-firebase/analytics": "^18.6.2",
+    "@react-navigation/native": "^6.1.9",
+    "@react-navigation/stack": "^6.3.20",
+    "@react-navigation/bottom-tabs": "^6.5.11",
+    "@react-navigation/drawer": "^6.6.6",
+    "@reduxjs/toolkit": "^2.0.1",
+    "react-redux": "^9.0.4",
+    "redux-persist": "^6.0.0",
+    "react-native": "0.72.7",
+    "react": "18.2.0",
+    "react-native-reanimated": "^3.6.1",
+    "react-native-gesture-handler": "^2.14.0",
+    "react-native-screens": "^3.27.0",
+    "react-native-safe-area-context": "^4.8.1",
+    "react-native-vector-icons": "^10.0.2",
+    "react-native-linear-gradient": "^2.8.3",
+    "react-native-fast-image": "^8.6.3",
+    "react-native-image-picker": "^7.1.0",
+    "react-native-document-picker": "^9.1.1",
+    "react-native-maps": "^1.8.0",
+    "react-native-geolocation-service": "^5.3.1",
+    "react-native-permissions": "^4.0.1",
+    "react-native-keychain": "^8.1.3",
+    "react-native-touch-id": "^4.4.1",
+    "react-native-biometrics": "^3.0.1",
+    "react-native-device-info": "^10.11.0",
+    "react-native-config": "^1.5.1",
+    "react-native-encrypted-storage": "^4.0.3",
+    "react-native-svg": "^14.0.0",
+    "react-native-animatable": "^1.3.3",
+    "react-native-modal": "^13.0.1",
+    "react-native-paper": "^5.11.3",
+    "react-native-elements": "^3.4.3",
+    "react-native-flash-message": "^0.4.2",
+    "react-native-progress": "^5.0.1",
+    "react-native-skeleton-placeholder": "^5.2.4",
+    "react-hook-form": "^7.48.2",
+    "axios": "^1.6.2",
+    "react-query": "^3.39.3",
+    "@tanstack/react-query": "^5.12.2",
+    "date-fns": "^2.30.0",
+    "lodash": "^4.17.21",
+    "react-native-dotenv": "^3.4.9",
+    "react-native-webview": "^13.6.3",
+    "react-native-pdf": "^6.7.1",
+    "react-native-share": "^10.0.0",
+    "react-native-haptic-feedback": "^2.2.0",
+    "react-native-sound": "^0.11.2",
+    "react-native-orientation-locker": "^1.7.0",
+    "react-native-splash-screen": "^3.3.0",
+    "react-native-bootsplash": "^5.0.4",
+    "react-native-mmkv": "^2.11.0",
+    "react-native-restart": "^0.0.27",
+    "react-native-version-check": "^3.4.7",
+    "react-native-code-push": "^8.2.1",
+    "@sentry/react-native": "^5.15.0"
+  },
+  "devDependencies": {
+    "@babel/core": "^7.23.5",
+    "@babel/preset-env": "^7.23.5",
+    "@babel/runtime": "^7.23.5",
+    "@react-native/eslint-config": "^0.72.2",
+    "@react-native/metro-config": "^0.72.11",
+    "@storybook/addon-actions": "^7.6.3",
+    "@storybook/addon-essentials": "^7.6.3",
+    "@storybook/react-native": "^7.6.3",
+    "@testing-library/react-native": "^12.4.2",
+    "@types/jest": "^29.5.8",
+    "@types/lodash": "^4.14.202",
+    "@types/react": "^18.2.38",
+    "@types/react-native": "^0.72.8",
+    "@types/react-native-vector-icons": "^6.4.18",
+    "@types/react-test-renderer": "^18.0.6",
+    "@typescript-eslint/eslint-plugin": "^6.13.1",
+    "@typescript-eslint/parser": "^6.13.1",
+    "babel-jest": "^29.7.0",
+    "detox": "^20.13.5",
+    "eslint": "^8.54.0",
+    "eslint-plugin-react": "^7.33.2",
+    "eslint-plugin-react-native": "^4.1.0",
+    "jest": "^29.7.0",
+    "metro-react-native-babel-preset": "^0.76.8",
+    "prettier": "^3.1.0",
+    "react-native-clean-project": "^4.0.3",
+    "react-native-storybook-loader": "^2.0.5",
+    "react-test-renderer": "18.2.0",
+    "typescript": "^5.3.2",
+    "reactotron-react-native": "^5.0.4",
+    "reactotron-redux": "^3.1.3",
+    "flipper-plugin-react-native-performance": "^0.3.0"
+  },
+  "jest": {
+    "preset": "react-native",
+    "setupFilesAfterEnv": [
+      "<rootDir>/src/utils/testSetup.js"
+    ],
+    "testPathIgnorePatterns": [
+      "/node_modules/",
+      "/e2e/"
+    ],
+    "collectCoverageFrom": [
+      "src/**/*.{js,jsx,ts,tsx}",
+      "!src/**/*.stories.{js,jsx,ts,tsx}",
+      "!src/assets/**",
+      "!src/utils/testSetup.js"
+    ],
+    "coverageReporters": [
+      "text",
+      "lcov",
+      "html"
+    ],
+    "transform": {
+      "^.+\\.(js|jsx|ts|tsx)$": "babel-jest"
+    },
+    "moduleNameMapping": {
+      "^@/(.*)$": "<rootDir>/src/$1"
+    }
+  },
+  "eslintConfig": {
+    "root": true,
+    "extends": [
+      "@react-native",
+      "@typescript-eslint/recommended"
+    ]
+  },
+  "prettier": {
+    "arrowParens": "avoid",
+    "bracketSameLine": true,
+    "bracketSpacing": false,
+    "singleQuote": true,
+    "trailingComma": "all",
+    "semi": false,
+    "printWidth": 100,
+    "tabWidth": 2,
+    "useTabs": false
+  },
+  "react-native": {
+    "android": {
+      "sourceDir": "./android",
+      "isLibrary": false,
+      "packageName": "com.cavendishauto.mobile"
+    },
+    "ios": {
+      "sourceDir": "./ios",
+      "isLibrary": false,
+      "bundleIdentifier": "com.cavendishauto.mobile"
+    }
+  },
+  "detox": {
+    "testRunner": {
+      "args": {
+        "$0": "jest",
+        "config": "e2e/jest.config.js"
+      },
+      "jest": {
+        "setupFilesAfterEnv": [
+          "<rootDir>/e2e/init.js"
+        ]
+      }
+    },
+    "apps": {
+      "ios": {
+        "type": "ios.app",
+        "binaryPath": "ios/build/Build/Products/Debug-iphonesimulator/CavendishMobile.app"
+      },
+      "android": {
+        "type": "android.apk",
+        "binaryPath": "android/app/build/outputs/apk/debug/app-debug.apk"
+      }
+    },
+    "devices": {
+      "simulator": {
+        "type": "ios.simulator",
+        "device": {
+          "type": "iPhone 14"
+        }
+      },
+      "emulator": {
+        "type": "android.emulator",
+        "device": {
+          "avdName": "Pixel_4_API_30"
+        }
+      }
+    },
+    "configurations": {
+      "ios": {
+        "device": "simulator",
+        "app": "ios"
+      },
+      "android": {
+        "device": "emulator",
+        "app": "android"
+      }
+    }
+  },
+  "engines": {
+    "node": ">=18.0.0",
+    "npm": ">=8.0.0"
+  }
+}
